@@ -1,0 +1,7 @@
+execution_id: INIT-4169a972c13a
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:51:04+00:00"
+commit: e7ebc3ee33281f767852725ee8eaf8754f4bd69a
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/visioStencils
+observations: KirkAlton-Class7/visioStencils contains 4489 tracked paths in the analyzed source tree. The largest recognized file groups are Markdown (2 .md files), PNG (1 .png files), shell (1 .sh files).
