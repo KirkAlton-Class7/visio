@@ -1,2 +1,5 @@
 .DS_Store
 todo
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
